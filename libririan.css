@@ -1,0 +1,49 @@
+*{
+    
+  
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+    align-items: center;
+}
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     flex-direction: column;
+margin: 230px auto; 
+    text-align: center;
+height: 200px;
+width: 400px;
+    background-color: rgb(220, 220, 232);
+    border-radius:50px ;
+    opacity: 0.8;
+    padding: -20x;
+    color: navy;
+    align-items: center;
+    
+}
+input{
+    width: 300px;
+    height: 35px;
+    border-radius: 20px;
+    box-shadow: 1px -1px 10px rgb(63, 63, 130);
+    border-color: azure;
+    margin: 10px;
+}
+body{
+    color: ghostwhite;
+   background: linear-gradient(to right,rgb(24, 24, 123), rgb(128, 128, 128));
+}
+button{
+        width:150px;
+    height: 35px;
+    border-radius: 20px;
+    background-color: navy;
+    color: azure;
+}
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    background: linear-gradient(to right,rgb(10, 127, 237), rgb(174, 174, 174));
+}

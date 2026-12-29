@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nile Library - Librarian Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="dashboard.css">
+  <link rel="stylesheet" href="responsive.css">
+  
+</head>
+<body>
+    <!-- <div class="d10" >
+        <a href="dashboard.html" class="a1">
+            Home
+        </a>
+        <a href="librarfriends.html" class="a2">
+         Library Friends
+        </a>
+        <a href="achivements.html" class="a3">
+            achivements
+        </a>
+        <a href>
+
+        </a>
+    </div> -->
+<img src="logo (2).png" class="i5">
+    <h1>Librarian Dashboard</h1>
+    <p>Manage library books and view student booking requests</p>
+    <div class="div2">
+        <h2 class="h1">Add Or Manage Book</h2>
+    </div>
+<div class="div1">
+        <form>
+        <label>
+            Title Of The Book
+        </label>
+        <input type="text" class="i1" required>
+        <br>
+        <br>
+        <br>
+        <br>
+        <label >
+            Click to upload a cover image (PNG, JPG)
+        </label>
+        <input type="file" required> 
+        <br>
+        <br>
+        <br>
+        <br>
+        
+        <label>Barcode Number</label>
+        <input type="text" required class="i3"> 
+        <br>
+        <br>
+        <br>
+        <br>
+        <label for="bookTypeSelect">Book Type</label>
+<select id="bookTypeSelect" name="bookType" class="book-type-select" ></select>
+<br>
+<br>
+<br>
+
+        <label>
+            Description (optional)
+        </label>
+        <input type="text" class="i2">
+        <br>
+        <br>
+        <button class="b6">Save & Publish The Book</button>
+    </form>
+    <h1>
+        Published Books
+    </h1>
+    <h4>
+        No Published books yet
+    </h4>
+
+</div>
+<br>
+<br>
+<br>
+
+
+
+<h1>
+        Student Book Requests
+    </h1>
+    <p>Students who clicked Book, with their full details</p>
+    
+    <h2 class="h2">Student Booking Requests</h2>
+    <br>
+    <br>
+    <br>
+    
+   
+    </div>
+
+    <script src="dashboard.js"></script>
+    <script src="responsive.js"></script>
+</body>
+</html>

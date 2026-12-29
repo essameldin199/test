@@ -1,0 +1,369 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(to right, rgb(10, 127, 237), rgb(174, 174, 174));
+    color: #102a43;
+}
+
+.top-nav {
+    max-width: 1240px;
+    margin: 18px auto 0;
+    padding: 10px 20px;
+    background-color: #102a43;
+    color: #ffffff;
+    border-radius: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    box-shadow: 0 10px 24px rgba(16, 42, 67, 0.25);
+}
+
+.nav-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-logo {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+    border-radius: 12px;
+    background-color: #ffffff;
+    padding: 4px;
+}
+
+.nav-title {
+    display: block;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.2;
+}
+
+.nav-sub {
+    display: block;
+    font-size: 12px;
+    color: #bcccdc;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.12);
+    padding: 8px 16px;
+    border-radius: 18px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.24);
+}
+
+.profile-chip {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    color: #102a43;
+    padding: 6px 14px 6px 6px;
+    border-radius: 24px;
+}
+
+.profile-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-meta {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.profile-name {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.profile-id {
+    font-size: 11px;
+    color: #486581;
+}
+
+.page-wrap {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 24px 16px 60px;
+}
+
+.hero-box {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.hero-box h1 {
+    margin: 0 0 8px;
+    font-size: 42px;
+    color: #102a43;
+}
+
+.hero-box p {
+    margin: 0;
+    font-size: 17px;
+    color: #102a43;
+}
+
+.booking-panel {
+    background-color: #102a43;
+    color: #ffffff;
+    border-radius: 28px;
+    padding: 28px;
+    max-width: 780px;
+    margin: 0 auto 36px;
+    box-shadow: 0 14px 30px rgba(16, 42, 67, 0.25);
+}
+
+.booking-panel h2 {
+    margin: 0 0 20px;
+    font-size: 24px;
+    text-align: center;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.field-group label {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.field-group input,
+.field-group select {
+    height: 42px;
+    border-radius: 20px;
+    border: none;
+    padding: 0 16px;
+    font-size: 15px;
+    color: #102a43;
+    background-color: #ffffff;
+}
+
+.submit-btn {
+    margin-top: 6px;
+    height: 44px;
+    border-radius: 22px;
+    border: none;
+    background-color: #ffffff;
+    color: #102a43;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #e6f0fa;
+}
+
+.status-msg {
+    min-height: 20px;
+    margin: 0;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #90e0ef;
+}
+
+.books-section h2 {
+    text-align: center;
+    font-size: 28px;
+    margin: 0 0 20px;
+    color: #102a43;
+}
+
+.books-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.book-card {
+    width: 250px;
+    background-color: #102a43;
+    color: #ffffff;
+    border-radius: 24px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 10px 22px rgba(16, 42, 67, 0.22);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.book-cover {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.book-title {
+    margin: 4px 0 0;
+    font-size: 19px;
+}
+
+.book-meta {
+    margin: 0;
+    font-size: 13px;
+    color: #d9e2ec;
+}
+
+.book-desc {
+    margin: 0;
+    font-size: 13px;
+    color: #bcccdc;
+}
+
+.card-book-btn {
+    width: 100%;
+    height: 38px;
+    border-radius: 18px;
+    border: none;
+    background-color: #ffffff;
+    color: #102a43;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.card-book-btn:hover {
+    background-color: #e6f0fa;
+}
+
+.empty-books {
+    background-color: #102a43;
+    color: #ffffff;
+    padding: 20px 28px;
+    border-radius: 20px;
+    font-size: 16px;
+}
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.div1,
+.library-page,
+.published-section,
+#studentGradeFromBox,
+#studentBooksList,
+#publishedBooksList,
+#bookingRequestsRenderBox {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  min-height: 0;
+}
+
+input,
+select,
+textarea,
+button {
+  max-width: 100%;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="search"],
+select.book-type-select,
+#studentGradeInput,
+#studentFromSelect,
+#bookTypeSelect {
+  width: min(600px, 100%);
+  min-height: 40px;
+  height: auto;
+  line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 12px 10px;
+  }
+
+  .div1 {
+    padding: 16px 12px;
+    border-radius: 18px;
+  }
+
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .book-card,
+  [data-book-type-section] {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .div1 {
+    max-width: 92%;
+  }
+
+  .book-card {
+    flex: 1 1 calc(50% - 16px);
+  }
+}
+
+/* all form fields use the full width of the form */
+.booking-form input[type="text"],
+.booking-form select {
+    width: 100%;
+}
+
+.nav-links { flex-wrap: wrap; justify-content: center; }
+@media (max-width: 768px) { .top-nav { flex-wrap: wrap; justify-content: center; } }
+
+/* same text sizes and weights as the original design */
+#studentGradeFromBox label,
+#studentGradeFromBox input { font-size: 15px; }
+#studentGradeFromBox input[type="file"] { font-weight: 700; }
+#studentAchievementsLink { font-weight: 700; }

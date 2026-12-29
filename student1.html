@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nile Library - Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="student1.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <header class="top-nav">
+        <div class="nav-brand">
+            <img src="logo (2).png" alt="Nile Library Logo" class="nav-logo">
+            <div>
+                <span class="nav-title">Nile Library</span>
+                <span class="nav-sub">Student Portal</span>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="libririan.html" class="nav-link">Librarian</a>
+            <a href="achivements.html" class="nav-link" id="studentAchievementsLink">Achievements</a>
+            <a href="ruels.html" class="nav-link">Library Rules</a>
+        </nav>
+        <div class="profile-chip" id="studentProfileChip">
+            <img src="essameldin.jfif" alt="Student Avatar" class="profile-avatar">
+            <div class="profile-meta">
+                <span class="profile-name" id="profileNameDisplay">Student Guest</span>
+                <span class="profile-id" id="profileParentIdDisplay">Parent ID: --</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-wrap">
+        <section class="hero-box">
+            <h1>Browse & Book Library Books</h1>
+            <p>Enter your name and your parent's national number to request a book directly to the librarian dashboard.</p>
+        </section>
+
+        <section class="booking-panel">
+            <h2>Student Booking Details</h2>
+            <form id="studentBookingForm" class="booking-form">
+                <div class="field-group">
+                    <label for="studentNameInput">Student Full Name</label>
+                    <input type="text" id="studentNameInput" placeholder="Enter your full name" required>
+                </div>
+                <div class="field-group">
+                    <label for="parentNationalIdInput">Parent National Number</label>
+                    <input type="text" id="parentNationalIdInput" placeholder="Enter parent national number" inputmode="numeric" pattern="[0-9]{14}" autocomplete="off" required>
+                </div>
+                <div class="field-group">
+                    <label for="bookSelectInput">Choose Book</label>
+                    <select id="bookSelectInput" required></select>
+                </div>
+                <button type="submit" class="submit-btn">Confirm Book Request</button>
+                <p id="bookingStatusMsg" class="status-msg"></p>
+            </form>
+        </section>
+
+        <section class="books-section">
+            <h2>Available Books</h2>
+            <div id="studentBooksGrid" class="books-grid"></div>
+        </section>
+    </main>
+
+    <script src="student.1.js"></script>
+    <script src="language.js"></script>
+    <script src="responsive.js"></script>
+</body>
+</html>
