@@ -12,14 +12,14 @@
 }
 .p1{
     font-size: 100px;
-    color: ghostwhite;
+color:navy;
     margin-bottom: 20px;
     margin-top: 0;
   
 }
 .p2{
  font-size: 60px;
- color: ghostwhite;
+ color:navy;
  text-align: center;
 
 }
@@ -47,7 +47,7 @@ width: 500px;
 }
 body{
   
-    background: linear-gradient(to right,rgb(10, 127, 237), rgb(174, 174, 174));
+    background: linear-gradient(180deg, #f8fafc 0%, #e6eef7 55%, #dbe7f3 100%);
 
 }
 html,
@@ -130,4 +130,7 @@ select.book-type-select,
   .book-card {
     flex: 1 1 calc(50% - 16px);
   }
+}
+body{
+  background: linear-gradient(180deg, #f8fafc 0%, #e6eef7 55%, #dbe7f3 100%);
 }

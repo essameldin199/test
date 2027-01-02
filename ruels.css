@@ -227,7 +227,6 @@ body[dir="rtl"] {
     height: 380px;
   }
 }
-/* SMART and LIBRARY: plain text under the rule cards */
 .rules-words {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));

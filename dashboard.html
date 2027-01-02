@@ -1,105 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nile Library - Librarian Dashboard</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="dashboard.css">
-  <link rel="stylesheet" href="responsive.css">
-  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nile Library - Librarian Dashboard</title>
+  <link rel="stylesheet" href="portal.css">
+  <link rel="stylesheet" href="font.css">
 </head>
 <body>
-    <!-- <div class="d10" >
-        <a href="dashboard.html" class="a1">
-            Home
-        </a>
-        <a href="librarfriends.html" class="a2">
-         Library Friends
-        </a>
-        <a href="achivements.html" class="a3">
-            achivements
-        </a>
-        <a href>
+  <nav>
+    <img src="logo (2).png" alt="Nile Library">
+    <a href="index.html" data-ar="الرئيسية">Home</a>
+    <a href="student1.html"  data-ar="الطالب">Student</a>
+    <a href="libririan.html" class="current" data-ar="أمين المكتبة">Librarian</a>
+    <a href="achivements.html" data-ar="الإنجازات">Achievements</a>
+    <a href="ruels.html" data-ar="قواعد المكتبة">Library Rules</a>
+    <button type="button" id="langButton"></button>
+  </nav>
+  <main>
+    <h1 data-ar="لوحة أمين المكتبة">Librarian Dashboard</h1>
 
-        </a>
-    </div> -->
-<img src="logo (2).png" class="i5">
-    <h1>Librarian Dashboard</h1>
-    <p>Manage library books and view student booking requests</p>
-    <div class="div2">
-        <h2 class="h1">Add Or Manage Book</h2>
-    </div>
-<div class="div1">
-        <form>
-        <label>
-            Title Of The Book
-        </label>
-        <input type="text" class="i1" required>
-        <br>
-        <br>
-        <br>
-        <br>
-        <label >
-            Click to upload a cover image (PNG, JPG)
-        </label>
-        <input type="file" required> 
-        <br>
-        <br>
-        <br>
-        <br>
-        
-        <label>Barcode Number</label>
-        <input type="text" required class="i3"> 
-        <br>
-        <br>
-        <br>
-        <br>
-        <label for="bookTypeSelect">Book Type</label>
-<select id="bookTypeSelect" name="bookType" class="book-type-select" ></select>
-<br>
-<br>
-<br>
-
-        <label>
-            Description (optional)
-        </label>
-        <input type="text" class="i2">
-        <br>
-        <br>
-        <button class="b6">Save & Publish The Book</button>
+    <form id="manualForm" class="card">
+      <h2 data-ar="إضافة كتاب يدويًا">Add Book Manually</h2>
+      <div class="fields">
+        <label><span data-ar="عنوان الكتاب">Title Of The Book</span>
+          <input id="title" required></label>
+        <label><span data-ar="صورة الغلاف">Cover Image</span>
+          <input id="cover" type="file" accept="image/*" required></label>
+        <label><span data-ar="رقم الباركود">Barcode Number</span>
+          <input id="barcode" required></label>
+        <label><span data-ar="نوع الفهرس">Type of Index</span>
+          <select id="manualIndex" required></select></label>
+        <label><span data-ar="الوصف (اختياري)">Description (optional)</span>
+          <input id="description"></label>
+      </div>
+      <div class="center"><button class="button" data-ar="حفظ ونشر الكتاب">Save &amp; Publish The Book</button></div>
     </form>
-    <h1>
-        Published Books
-    </h1>
-    <h4>
-        No Published books yet
-    </h4>
 
-</div>
-<br>
-<br>
-<br>
+    <form id="bookForm" class="card">
+      <h2 data-ar="نشر الكتب من ملف إكسل">Publish Books From Excel</h2>
+      <div class="fields">
+        <label><span data-ar="ملف الإكسل (.xlsx)">Excel File (.xlsx)</span>
+          <input id="excel" type="file" accept=".xlsx" required></label>
+        <label><span data-ar="الفهرس للكتب التي ليس لها فهرس في الملف">Index for books without one in the sheet</span>
+          <select id="bookIndex"></select></label>
+      </div>
+      <div class="center">
+        <button class="button" data-ar="نشر الكتب">Publish Books</button>
+        <p id="bookMessage"></p>
+      </div>
+    </form>
 
+    <h2 data-ar="الكتب المنشورة">Published Books</h2>
+    <input id="search" class="search" type="search">
+    <p id="count" class="empty"></p>
+    <div id="books" class="list"></div>
+    <div class="center"><button type="button" id="more" class="button" data-ar="عرض المزيد">Show more</button><button type="button" id="less" class="button" data-ar="عرض أقل" hidden>Show less</button></div>
 
+    <h2 data-ar="طلبات حجز الطلاب">Student Booking Requests</h2>
+    <div id="requests" class="list"></div>
 
-<h1>
-        Student Book Requests
-    </h1>
-    <p>Students who clicked Book, with their full details</p>
-    
-    <h2 class="h2">Student Booking Requests</h2>
-    <br>
-    <br>
-    <br>
-    
-   
-    </div>
-
-    <script src="dashboard.js"></script>
-    <script src="responsive.js"></script>
+    <form id="indexForm" class="card">
+      <h2 data-ar="تحديث الفهرس">Index Update</h2>
+      <div class="fields">
+        <label><span data-ar="العام الدراسي الجديد">New Academic Year</span>
+          <input id="year" required></label>
+        <label><span data-ar="بداية الفهرس من">Starting Index From</span>
+          <input id="start" type="number" min="1" required></label>
+        <label><span data-ar="نهاية الفهرس إلى">Ending Index To</span>
+          <input id="end" type="number" min="1" required></label>
+        <label><span data-ar="نوع الفهرس">Type of Index</span>
+          <select id="type"></select></label>
+        <label><span data-ar="هذا النوع من">This Type From</span>
+          <input id="from" type="number" min="1" required></label>
+        <label><span data-ar="هذا النوع إلى">This Type To</span>
+          <input id="to" type="number" min="1" required></label>
+      </div>
+      <div class="center">
+        <button class="button" data-ar="تحديث">Update</button>
+        <p id="indexMessage"></p>
+      </div>
+    </form>
+  </main>
+  <script src="books-data.js"></script>
+  <script src="index-data.js"></script>
+  <script src="excel.js"></script>
+  <script src="dashboard.js"></script>
 </body>
 </html>

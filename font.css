@@ -1,0 +1,8 @@
+*:not(i):not([class*="fa-"]),
+input::placeholder,
+textarea::placeholder {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif !important;
+}
+::file-selector-button {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif !important;
+}

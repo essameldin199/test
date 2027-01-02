@@ -353,7 +353,6 @@ select.book-type-select,
   }
 }
 
-/* all form fields use the full width of the form */
 .booking-form input[type="text"],
 .booking-form select {
     width: 100%;
@@ -362,7 +361,6 @@ select.book-type-select,
 .nav-links { flex-wrap: wrap; justify-content: center; }
 @media (max-width: 768px) { .top-nav { flex-wrap: wrap; justify-content: center; } }
 
-/* same text sizes and weights as the original design */
 #studentGradeFromBox label,
 #studentGradeFromBox input { font-size: 15px; }
 #studentGradeFromBox input[type="file"] { font-weight: 700; }

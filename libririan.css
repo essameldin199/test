@@ -12,7 +12,7 @@ div{
      flex-direction: column;
 margin: 230px auto; 
     text-align: center;
-height: 200px;
+height: 250px;
 width: 400px;
     background-color: rgb(220, 220, 232);
     border-radius:50px ;
@@ -45,5 +45,5 @@ body{
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 body{
-    background: linear-gradient(to right,rgb(10, 127, 237), rgb(174, 174, 174));
+    background: linear-gradient(180deg, #f8fafc 0%, #e6eef7 55%, #dbe7f3 100%);
 }

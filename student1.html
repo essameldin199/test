@@ -1,73 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nile Library - Student</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="student1.css">
-    <link rel="stylesheet" href="responsive.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nile Library - Student</title>
+  <link rel="stylesheet" href="portal.css">
+  <link rel="stylesheet" href="font.css">
 </head>
 <body>
-    <header class="top-nav">
-        <div class="nav-brand">
-            <img src="logo (2).png" alt="Nile Library Logo" class="nav-logo">
-            <div>
-                <span class="nav-title">Nile Library</span>
-                <span class="nav-sub">Student Portal</span>
-            </div>
-        </div>
-        <nav class="nav-links">
-            <a href="index.html" class="nav-link">Home</a>
-            <a href="libririan.html" class="nav-link">Librarian</a>
-            <a href="achivements.html" class="nav-link" id="studentAchievementsLink">Achievements</a>
-            <a href="ruels.html" class="nav-link">Library Rules</a>
-        </nav>
-        <div class="profile-chip" id="studentProfileChip">
-            <img src="essameldin.jfif" alt="Student Avatar" class="profile-avatar">
-            <div class="profile-meta">
-                <span class="profile-name" id="profileNameDisplay">Student Guest</span>
-                <span class="profile-id" id="profileParentIdDisplay">Parent ID: --</span>
-            </div>
-        </div>
-    </header>
+  <nav>
+    <img src="logo (2).png" alt="Nile Library">
+    <a href="index.html" data-ar="الرئيسية">Home</a>
+    <a href="student1.html" class="current" data-ar="الطالب">Student</a>
+    <a href="libririan.html"  data-ar="أمين المكتبة">Librarian</a>
+    <a href="achivements.html" data-ar="الإنجازات">Achievements</a>
+    <a href="ruels.html" data-ar="قواعد المكتبة">Library Rules</a>
+    <button type="button" id="langButton"></button>
+  </nav>
+  <main>
+    <h1 data-ar="تصفح واحجز كتب المكتبة">Browse &amp; Book Library Books</h1>
 
-    <main class="page-wrap">
-        <section class="hero-box">
-            <h1>Browse & Book Library Books</h1>
-            <p>Enter your name and your parent's national number to request a book directly to the librarian dashboard.</p>
-        </section>
+    <form id="studentForm" class="card">
+      <h2 data-ar="بيانات حجز الطالب">Student Booking Details</h2>
+      <div class="fields">
+        <label><span data-ar="اسم الطالب بالكامل">Student Full Name</span>
+          <input id="name" required></label>
+        <label><span data-ar="الرقم القومي لولي الأمر (14 رقم)">Parent National Number (14 digits)</span>
+          <input id="parent" inputmode="numeric" maxlength="14" pattern="\d{14}" required></label>
+        <label><span data-ar="المرحلة الدراسية">Grade Level</span>
+          <input id="grade"></label>
+        <label><span data-ar="الشعبة">Section</span>
+          <select id="section"><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option></select></label>
+        <label><span data-ar="صورة الطالب">Student Photo</span>
+          <input id="photo" type="file" accept="image/*"></label>
+      </div>
+      <p id="message" class="center"></p>
+    </form>
 
-        <section class="booking-panel">
-            <h2>Student Booking Details</h2>
-            <form id="studentBookingForm" class="booking-form">
-                <div class="field-group">
-                    <label for="studentNameInput">Student Full Name</label>
-                    <input type="text" id="studentNameInput" placeholder="Enter your full name" required>
-                </div>
-                <div class="field-group">
-                    <label for="parentNationalIdInput">Parent National Number</label>
-                    <input type="text" id="parentNationalIdInput" placeholder="Enter parent national number" inputmode="numeric" pattern="[0-9]{14}" autocomplete="off" required>
-                </div>
-                <div class="field-group">
-                    <label for="bookSelectInput">Choose Book</label>
-                    <select id="bookSelectInput" required></select>
-                </div>
-                <button type="submit" class="submit-btn">Confirm Book Request</button>
-                <p id="bookingStatusMsg" class="status-msg"></p>
-            </form>
-        </section>
+    <h2 data-ar="فهرس المكتبة">Library Index</h2>
+    <div class="table-box">
+      <table>
+        <thead><tr>
+          <th data-ar="الرقم">Number</th><th data-ar="الموضوع">Subject</th>
+          <th data-ar="السؤال">Big question</th><th data-ar="ماذا ستجد">What you find</th>
+        </tr></thead>
+        <tbody id="indexRows"></tbody>
+      </table>
+    </div>
 
-        <section class="books-section">
-            <h2>Available Books</h2>
-            <div id="studentBooksGrid" class="books-grid"></div>
-        </section>
-    </main>
-
-    <script src="student.1.js"></script>
-    <script src="language.js"></script>
-    <script src="responsive.js"></script>
+    <div id="filters" class="filters"></div>
+    <h2 data-ar="الكتب المتاحة">Available Books</h2>
+    <input id="search" class="search" type="search">
+    <p id="count" class="empty"></p>
+    <div id="books" class="list"></div>
+    <div class="center"><button type="button" id="more" class="button" data-ar="عرض المزيد">Show more</button><button type="button" id="less" class="button" data-ar="عرض أقل" hidden>Show less</button></div>
+  </main>
+  <script src="books-data.js"></script>
+  <script src="index-data.js"></script>
+  <script src="student.1.js"></script>
 </body>
 </html>

@@ -1,4 +1,3 @@
-// language button at the end of the nav (achievements and rules pages)
 (() => {
   const nav = document.getElementById('libNav');
   if (!nav) return;

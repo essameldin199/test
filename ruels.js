@@ -30,7 +30,6 @@
     }
   ];
 
-  // word rules: the capital letters spell SMART and LIBRARY
   const WORD_RULES = [
     {
       title: 'SMART',

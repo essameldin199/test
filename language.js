@@ -119,7 +119,6 @@ function t(key) {
 }
 
 function lockLogoCentered() {
-  // pages with a top bar lay out their own images
   if (document.querySelector('.top-nav')) return;
   document.querySelectorAll('img').forEach((img) => {
     if (img.id === 'languageSwitcherBtn') return;
